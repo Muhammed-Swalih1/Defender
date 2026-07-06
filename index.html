@@ -1,0 +1,1591 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+
+
+  </head>
+  <body>
+    
+ <style>
+    
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #fff;
+    } 
+    .top-bar{
+    background:#020257;
+    color:rgb(248, 241, 241);
+    font-size:14px;
+    padding-top: 100px;
+}
+    
+
+.top-bar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar{
+    
+    top: 40px;   
+    width: 100%;
+    z-index: 999;
+    background: white;
+    position: fixed;
+}
+
+.navbar-custom{
+    background:#f2f2f6;
+    padding:15px 20px;
+    color: black;
+    font-size: 14px;
+    
+}
+    
+
+.navbar-custom .nav-link{
+    color:white;
+    font-size:14px;
+    font-weight:500;
+    
+}
+
+
+.navbar-brand{
+    color:rgb(29, 28, 28);
+    font-size:24px;
+    letter-spacing:2px;
+}
+
+@media (max-width: 991px){
+
+    .navbar-brand{
+        font-size:20px;
+    }
+
+    .navbar-nav{
+        text-align:center;
+        padding-top:15px;
+    }
+
+    .navbar-nav .nav-item{
+        margin:5px 0;
+    }
+}
+.video-container{
+    position:relative;
+    width:100%;
+    height:100vh;
+}
+
+.video-container video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+ .pause-btn{
+    position:absolute;
+    bottom:30px;
+    left:30px;
+    z-index:10;
+}
+
+.chat-btn{
+    position:absolute;
+    bottom:30px;
+    right:30px;
+    z-index:10;
+}
+
+ .hero{
+    position: relative;
+    width: 100%;
+}
+
+.hero img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.content{
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    color: white;
+    z-index: 2;
+}
+
+
+
+.content p{
+    font-size: clamp(14px, 1.5vw, 24px);
+    margin-top: 20px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 768px){
+    .content{
+        left: 5%;
+    }
+
+    .content h1{
+        font-size: 10vw;
+    }
+
+    .content p{
+        font-size: 4vw;
+    }
+}
+
+
+.find-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+.find-btn:hover{text-decoration-line: underline;}
+
+.find-btn .arrow{
+    font-size: 28px;
+    line-height: 1;
+}
+
+/* NEXT */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+/* just funn */
+
+
+.mySwiper{
+    width:100%;
+    padding:50px 0;
+    height: 650px;
+    overflow: visible;
+    padding-bottom: 0;
+    position: relative;
+    padding-bottom: 70px;
+}
+
+.swiper-slide{
+    position:relative;
+    transform:scale(1);
+    height: 650px;
+    overflow: hidden;
+
+
+}
+
+.swiper-slide-active{
+    transform:scale(1);
+    opacity:1;
+}
+
+.swiper-slide img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+   
+}
+
+.slide-overlay{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 45%;
+
+
+    background: linear-gradient(
+        to top,
+        hwb(0 1% 97%),
+        #a4393900
+    );
+}
+
+.content{
+    position:absolute;
+    bottom:60px;
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+    color:white;
+    width: 90%;
+    z-index: 10;
+}
+
+.slide-content h2{
+    font-size: 48px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.slide-content p{
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.btn-group{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-explore{
+    background: white;
+    color: black;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-build{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 20px;
+    
+}
+ 
+
+/* botton */
+.custom-nav{
+    position:absolute;
+    
+    left:20px;
+    bottom: -100px;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+    z-index:100;
+    
+}
+
+.swiper-button-prev,
+.swiper-button-next{
+    position:static !important;
+    margin:0 !important;
+    color:rgb(95, 94, 94);
+
+
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after{
+    font-size:10px;
+}
+
+.swiper-pagination{
+    position:static !important;
+    width:auto !important;
+    color:rgb(90, 89, 89);
+    font-size:15px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .swiper-slide img{
+        height: 450px;
+    }
+
+    .swiper-pagination{
+        font-size: 20px;
+    }
+
+    .swiper-button-prev{
+        left: 30%;
+    }
+
+    .swiper-button-next{
+        right: 30%;
+    }
+}
+   /* botton */
+   @media(max-width:768px){
+
+  .custom-nav{
+      left:20px;
+      bottom:15px;
+      gap:12px;
+  }
+
+  .swiper-pagination{
+      font-size:18px;
+  }
+}
+
+/* nextsection */
+.action-section{
+    padding: 80px 0;
+}
+.action-card{
+    overflow: hidden;
+}
+.action-card .image-box{
+    overflow: hidden;
+}
+.action-card img{
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: .5s;
+}
+.action-card:hover img{
+    transform: scale(1.08);
+}
+.action-card h4{
+    margin-top:30px;
+    font-size:10px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom: 5px;
+}
+.action-card p{
+    margin:20px 0;
+    color:#555;
+    font-size:10px;
+}
+.action-card a{
+    text-decoration:none;
+    color:#000;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-size: 10px;
+}
+.action-card a span{
+    font-size:24px;
+    transition:.3s;
+}
+.action-card:hover a span{
+    transform:translateX(5px);
+}
+
+/* Tablet */
+@media(max-width:991px){
+
+.action-card h3{
+    font-size:26px;
+}
+
+.action-card p{
+    font-size:17px;
+}
+
+}
+
+/* Mobile */
+@media(max-width:767px){
+
+.action-section{
+    padding:50px 0;
+}
+
+.action-card{
+    margin-bottom:40px;
+}
+
+.action-card img{
+    height:220px;
+}
+
+.action-card h3{
+    font-size:22px;
+}
+
+.action-card p{
+    font-size:16px;
+}
+
+}
+
+/* section22 */
+.accessories-section{
+    background:whitesmoke;
+    padding:10px 40px;
+    
+}
+
+.content-box{
+    max-width:320px;
+    padding-top: 40px;
+    
+}
+
+.content-box h2{
+    font-size:40px;
+    font-weight:550;
+    line-height:1.05;
+    text-transform:uppercase;
+    margin-bottom:25px;
+}
+
+.content-box p{
+    font-size:15px;
+    line-height:1.6;
+    margin-bottom:30px;
+    color: #848486;
+}
+
+.shop-btn{
+    background:#0b0b0b;
+    color:#fff;
+    padding:18px 35px;
+    text-decoration:none;
+    display:inline-block;
+    font-weight:550;
+    letter-spacing:2px;
+}
+
+.hero-img{
+    width:99%;
+    height:720px;
+    object-fit:cover;
+    display: block;
+}
+
+/* Tablet */
+@media(max-width:991px){
+
+    .accessories-section{
+        padding:30px 20px;
+    }
+
+    .content-box{
+        max-width:100%;
+        margin-bottom:30px;
+    }
+
+    .content-box h2{
+        font-size:42px;
+    }
+
+    .hero-img{
+        height:500px;
+    }
+}
+
+/* Mobile */
+@media(max-width:767px){
+
+    .content-box h2{
+        font-size:32px;
+        line-height:1.2;
+    }
+
+    .content-box p{
+        font-size:15px;
+    }
+
+    .hero-img{
+        height:280px;
+    }
+
+    .shop-btn{
+        width:100%;
+        text-align:center;
+    }
+}
+
+/* on mood */
+
+.journey-section{
+    background-color: transparent;
+    padding-bottom:70px;
+    margin-left: 40PX;
+}
+
+.journey-img{
+    width:100%;
+    height:550px;
+    object-fit:cover;
+    display:block;
+}
+
+.journey-content{
+    padding-top:40px;
+}
+
+.journey-content h2{
+    font-size:22px;
+    letter-spacing:3px;
+    font-weight:600;
+}
+
+.journey-content p{
+    font-size:18px;
+    color:#666;
+    margin-bottom:25px;
+}
+
+.journey-btn{
+    background:#0b0b0b;
+    color:#fff;
+    padding:18px 35px;
+    text-decoration:none;
+    display:inline-block;
+    letter-spacing:2px;
+}
+
+/* Tablet */
+@media(max-width:991px){
+
+    .journey-img{
+        height:400px;
+    }
+
+    .journey-content{
+        padding:30px 0;
+    }
+}
+
+/* Mobile */
+@media(max-width:767px){
+
+    .journey-img{
+        height:250px;
+    }
+
+    .journey-content h2{
+        margin-bottom:15px;
+    }
+
+    .journey-btn{
+        width:100%;
+        text-align:center;
+    }
+}
+
+/* WHATSSECTION */
+.updates-section{
+    background:#f2f2f6;
+    padding:80px 20px;
+}
+
+.updates-title{
+    font-size:40px;
+    font-weight:700;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+
+.updates-text{
+    font-size:18px;
+    color:#666;
+    margin-bottom: 0;
+}
+.signup-form{
+    display:flex;
+    gap:15px;
+}
+
+.email-input{
+    flex:1;
+    height:58px;
+    border:1px solid #ccc;
+    padding:0 20px;
+    font-size:15px;
+    outline:none; 
+}
+
+.signup-btn{
+    background:#000;
+    color:#fff;
+    border:none;
+    padding:0 35px;
+    min-height:58px;
+    font-weight:600;
+    letter-spacing:1px;
+    white-space:nowrap;
+}
+
+.signup-btn:hover{
+    background:#333;
+}
+
+/* Mobile */
+@media(max-width:767px){
+
+    .updates-section{
+        padding:60px 20px;
+    }
+
+    .updates-title{
+        font-size:28px;
+    }
+
+    .updates-text{
+        font-size:16px;
+    }
+
+    .signup-form{
+        flex-direction:column;
+    }
+
+    .signup-btn{
+        width:100%;
+    }
+}
+/* footersection */
+.footer-section{
+    background:#f5f5f5;
+    padding:60px 0;
+}
+
+.footer-title{
+    font-size:15px;
+    font-weight:700;
+    letter-spacing:2px;
+    margin-bottom:25px;
+    color:#111;
+}
+
+.footer-links{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.footer-links li{
+    margin-bottom:12px;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:#555;
+    font-size:14px;
+    letter-spacing:1px;
+    transition:0.3s;
+}
+
+.footer-links a:hover{
+    color:#000;
+    
+    text-decoration: underline;
+}
+
+
+.social-item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:14px;
+}
+
+.social-icon{
+    width:60px;
+    height:60px;
+    background:#0b1320;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.social-item span{
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:1px;
+    color:#555;
+}
+
+/* Tablet */
+@media (max-width:992px){
+    .footer-section{
+        padding:50px 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+    .footer-title{
+        margin-top:20px;
+    }
+
+    .social-icon{
+        width:50px;
+        height:50px;
+        font-size:20px;
+    }
+
+    .footer-links li{
+        margin-bottom:10px;
+    }
+}
+
+
+
+
+
+.footer-bottom{
+    background:#f5f5f5;
+    padding:60px 30px;
+}
+
+.search-box{
+    max-width:700px;
+    border-bottom:1px solid #c7c7c7;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding-bottom:15px;
+    margin-bottom:70px;
+}
+
+.search-box i{
+    font-size:28px;
+    color:#666;
+}
+
+.search-box input{
+    border:none;
+    outline:none;
+    background:transparent;
+    width:100%;
+    font-size:14px;
+    letter-spacing:2px;
+}
+
+.footer-menu{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    margin-bottom:50px;
+}
+
+.footer-menu a{
+    text-decoration:none;
+    color:#555;
+    font-size:14px;
+    letter-spacing:1px;
+    position:relative;
+}
+
+.footer-menu a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-3px;
+    width:0;
+    height:1px;
+    background:#000;
+    transition:.3s;
+}
+
+.footer-menu a:hover::after{
+    width:100%;
+}
+
+.footer-logo{
+    margin-bottom:30px;
+}
+
+.footer-logo img{
+    max-width:90px;
+}
+
+.footer-text p{
+    color:#666;
+    font-size:14px;
+    line-height:1.8;
+    margin-bottom:18px;
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+    .footer-bottom{
+        padding:40px 20px;
+    }
+
+    .search-box{
+        margin-bottom:40px;
+    }
+
+    .footer-menu{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .footer-text p{
+        font-size:13px;
+        line-height:1.7;
+    }
+}
+  </style>
+</head>
+<body>
+
+  
+  <!-- Top Bar -->
+<div class="top-bar text-center py-2 ">
+    Experience India like never before with
+    <span class="text-decoration-underline">Defender Journeys</span>
+</div>
+
+<!-- Responsive Navbar -->
+<nav class="navbar navbar-expand-lg  position-relative">
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        
+
+        <!-- Toggle Button -->
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Content -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+
+            <!-- Left Menu -->
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">VEHICLES</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">OWNERS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">EXPLORE</a>
+                </li>
+                <li class="nav-item border-lg-start ps-lg-3">
+                    <a class="nav-link" href="#">SHOP NOW</a>
+                </li>
+            </ul>
+<a class="navbar-brand fw-bold mx-auto mx-lg-0" href="#">
+            DEFENDER
+        </a>
+            <!-- Right Menu -->
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-geo-alt"></i> RETAILERS
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-bookmark"></i> BUILDS
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-chat"></i> SUPPORT & CHAT
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-search fs-4"></i>
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+  <!-- next1 -->
+   <section class="position-relative vh-100 overflow-hidden">
+    
+    <div class="video-container">
+
+        <video autoplay muted loop id="myVideo">
+            <source src="defender image/218990_medium.mp4">
+        </video>
+
+        <button id="playPauseBtn" class="pause-btn">
+            <i class="bi bi-pause-fill"></i>
+        </button>
+
+        <button class="chat-btn">
+            <i class="bi bi-chat-text-fill"></i>
+        </button>
+
+        <div class="position-absolute top-50 start-0 translate-middle-y text-white ms-5">
+            <h1 class="display-2 fw-bold">EMBRACE THE IMPOSSIBLE</h1>
+            <p class="fs-2">SINCE 1948</p>
+
+            <button class="btn btn-outline-light">
+                ↓ EXPLORE
+            </button>
+        </div>
+
+    </div>
+
+</section>  
+
+
+    <div class="container-fluid bg-light py-3">
+    <div class="container">
+        <p class="fst-italic small mb-0">
+            Models shown are Defender Dakar D7X-R, not available for sale. 
+            Performed by professional drivers under controlled conditions on closed courses,
+             in testing or on designated rally stages. Do not attempt. Motorsport and off-road 
+             driving involve significant risk, including serious injury or death.
+        </p>
+    </div>
+</div>
+
+<section class="hero">
+    <img src="defender image/Use AI Image Jun 16, 2026, 12_15_36.png" alt="Defender">
+
+    <div class="content">
+        
+        <p>Defender wins in stock class at the 2026 Dakar Rally in its debut year</p>
+
+        <a href="#" class="find-btn">
+    <span class="arrow"></span>
+   >FIND OUT MORE
+</a>
+    </div>
+</section>
+
+<!-- next1 -->
+
+
+<!-- just fun -->
+<div style="background-color: #ebebee; height: 800PX; width: 100%;"class=mb-5>
+<div class="swiper mySwiper">
+
+  <div class="swiper-wrapper">
+
+<div class="swiper-slide">
+      <img src="defender image/imagec2.avif" alt="">
+
+    <div class="slide-overlay"></div>
+    
+      <div class="content">
+        <h2>DEFENDER 110</h2>
+        <h5>price from:$10,00,00</h5>
+        <p>load up.Go anywhere. An impressive loadspace,whit up to seven seats.</p>
+    <div class="btn-group">
+            <a href="#" class="btn-explore">
+              <span>→</span> EXPLORE
+            </a>
+
+            <a href="#" class="btn-build">
+              › BUILD YOUR OWN
+            </a>
+          </div>
+
+      </div>
+    </div>
+
+
+    <div class="swiper-slide">
+      <img src="defender image/imagec3.avif" alt="">
+
+    <div class="slide-overlay"></div>
+    
+      <div class="content">
+        <h2>DEFENDER 130</h2>
+        <h5>price fom:$20,33,00</h5>
+        <p>All in advanture.Shered epic advanture,With up to eigth seats.</p>
+    <div class="btn-group">
+            <a href="#" class="btn-explore">
+              <span>→</span> EXPLORE
+            </a>
+
+            <a href="#" class="btn-build">
+              › BUILD YOUR OWN
+            </a>
+          </div>
+
+      </div>
+    </div>
+
+    <div class="swiper-slide">
+      <img src="defender image/imagec4.avif" alt="">
+
+      <div class="slide-overlay"></div>
+
+      <div class="content">
+        <h2>DEFENDER OCTA</h2>
+        <p>For adventure of extream proportions. THe most powerful Defender ever made.</p>
+        <div class="btn-group">
+            <a href="#" class="btn-explore">
+              <span>→</span> EXPLORE
+            </a>
+
+            <a href="#" class="btn-build">
+              › BUILD YOUR OWN
+            </a>
+          </div>
+      </div>
+    </div>
+
+    <div class="swiper-slide">
+      <img src="defender image/imagec1.avif" alt="">
+
+      <div class="slide-overlay"></div>
+      <div class="content">
+        <h2>DEFENDER 90</h2>
+        <h5>Price from:$20,444,10</h5>
+
+        <p>Compact proprations,With the option of six seats.</p>
+        <div class="btn-group">
+            <a href="#" class="btn-explore">
+              <span>→</span> EXPLORE
+            </a>
+
+            <a href="#" class="btn-build">
+              › BUILD YOUR OWN
+            </a>
+          </div>
+      </div>
+    </div>
+
+    
+
+  </div>
+  
+<div class="custom-nav " >
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-next"></div>
+</div>
+</div>
+
+</div>
+<h2 style="font-weight: bold;font-size: 30px;">EXPLORE NEW HORIZONS</h2>
+<!-- nextsection -->
+
+<section class="action-section">
+    <div class="container">
+<div class="row g-5">
+<div class="col-lg-3 col-md-6">
+    <div class="action-card">
+        <div class="image-box">
+            <img src="defender image/defender110.webp" alt="....">
+        </div>
+        <h4>Build and order</h4>
+        <p>Build and order your Defender</p>
+
+        <a href="#">
+            <span>></span>
+            Build And Order
+        </a>
+    </div>
+</div>
+
+<div class="col-lg-3 col-md-6">
+    <div class="action-card">
+        <div class="image-box">
+            <img src="defender image/defender111.webp" alt="....">
+        </div>
+        <h4>TEST DRIVE DEFENDER</h4>
+        <p>Book a test drive with Defender.</p>
+
+        <a href="#">
+            <span>></span>
+            Build And Order
+        </a>
+    </div>
+</div>
+
+
+<div class="col-lg-3 col-md-6">
+    <div class="action-card">
+        <div class="image-box">
+            <img src="defender image/defende414.webp" alt="....">
+        </div>
+        <h4>RESERVE ONLINE</h4>
+        <p>Reserve your Defender today.</p>
+
+        <a href="#">
+            <span>></span>
+            Build And Order
+        </a>
+    </div>
+</div>
+
+
+<div class="col-lg-3 col-md-6">
+    <div class="action-card">
+        <div class="image-box">
+            <img src="defender image/defende777.webp" alt="....">
+        </div>
+        <h4>VIEW PRICES</h4>
+        <p>View vehicle price list.</p>
+
+        <a href="#">
+            <span>></span>
+            Build And Order
+        </a>
+    </div>
+</div>
+
+</div>
+    </div>
+</section>
+
+
+
+<!-- secton 22 -->
+<section class="accessories-section mb-2">
+    <div class="container-fluid">
+        <div class="row align-items-start">
+
+            <!-- Left Content -->
+            <div class="col-lg-4 col-md-12">
+                <div class="content-box">
+                    <h2>VEHICLE ACCESSORIES</h2>
+
+                    <p>
+                        Gear up for adventure. Browse our most popular
+                        accessories.
+                    </p>
+
+                    <a href="#" class="shop-btn">
+                        <span>→</span> SHOP NOW
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Image -->
+            <div class="col-lg-8 col-md-12">
+                <img src="defender image/defendwe123.avif"
+                     class="hero-img"alt="">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="journey-section mt-5">
+    <div class="container-fluid">
+
+        <img src="defender image/defender4343.jpg"
+             class="journey-img"
+             alt="">
+
+        <div class="container">
+            <div class="row journey-content">
+
+                <div class="col-lg-4">
+                    <h2>DEFENDER JOURNEYS</h2>
+                </div>
+
+                <div class="col-lg-5">
+                    <p>
+                        Experience India like never before with Defender Journeys.
+                    </p>
+
+                    <a href="#" class="journey-btn">
+                        → FIND OUT MORE
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- OHOSECTION -->
+
+<section class="action-section py-5 ">
+    <div class="container-fluid" style="background-color: #f2f2f6; height: 680px;">
+       <h2 style="font-size:40px; padding:50px 50px 10px 50px; letter-spacing: 2px; margin-bottom:0;font-weight: bolder;">
+    DEFENDER PARTNERSHIPS
+</h2>
+
+<p style="font-size:20px; padding:0 50px 20px 50px; letter-spacing:1px; margin:0;">
+    Together we embrace the impossible.
+</p>
+    <div class="container">
+<div class="row g-4">
+<div class="col-lg-4 col-md-6 col-12">
+    <div class="action-card">
+        <div class="image-box">
+            <img src="defender image/defender bbb.jpg" alt="....">
+        </div>
+        <h4>TUSK</h4>
+        <p style="font-size: 14px;">A driving force in conservation, working together to protect
+            <br> biodiversity and wildlife in Africa.</p>
+
+        <a href="#">
+            <span>></span>
+            Find out more
+        </a>
+    </div>
+</div>
+
+<div class="col-lg-4 col-md-6 col-12 mb-0">
+    <div class="action-card">
+        <div class="image-box">
+            <img src="defender image/defener rrr.webp" alt="....">
+        </div>
+        <h4>RED CROSS</h4>
+        <p style="font-size: 14px;" >75 years helping people across the world prepare for and recover<br>
+             from disasters and emergencies.</p>
+
+        <a href="#">
+            <span>></span>
+           Find out more
+        </a>
+    </div>
+</div>
+
+<div class="col-lg-4 col-md-6  col-12">
+    <div class="action-card">
+        <div class="image-box">
+            <img src="defender image/defender hhh.webp" alt="....">
+        </div>
+        <h4 >RUGBY WORLD CUP</h4>
+        <p style="font-size: 14px;">Defender and Rugby World Cup. Forged in history, destined for<br> greatness</p>
+
+        <a href="#">
+            <span>></span>
+            Find out more
+        </a>
+    </div>
+</div>
+
+</div>
+</div>
+
+ </div>
+</section>
+<section class="position-relative vh-100 overflow-hidden mb-4">
+    
+    <div class="video-container">
+
+        <video autoplay muted loop id="myVideo">
+            <source src="defender image/218990_medium.mp4">
+        </video>
+
+        <button id="playPauseBtn" class="pause-btn">
+            <i class="bi bi-pause-fill"></i>
+        </button>
+
+        <button class="chat-btn">
+            <i class="bi bi-chat-text-fill"></i>
+        </button>
+
+        <div class="position-absolute top-50 start-0 translate-middle-y text-white ms-5">
+            <h1 class="display-2 fw-bold">EMBRACE THE IMPOSSIBLE</h1>
+            <p class="fs-2">SINCE 1948</p>
+
+            <button class="btn btn-outline-light">
+                ↓ EXPLORE
+            </button>
+        </div>
+
+    </div>
+
+</section> 
+
+<!-- WHATS SECTION -->
+
+<section class="updates-section py-5">
+    <div class="container ">
+        <div class="row align-items-center">
+
+
+        <div class="col-lg-5 mb-4 mb-lg-0">
+        <h2 class="updates-title">
+            SEE WHAT'S COMING
+        </h2>
+
+        <p class="updates-text">
+            Get your updates direct from us
+        </p>
+        </div>
+
+         <div class="col-lg-7">
+            <form class="signup-form">
+                    
+                    <input type="email"
+                           class="email-input"
+                           placeholder="Enter your email address"
+                           required>
+
+                    <button type="submit" class="signup-btn">
+                        SIGN UP
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- foootersectoin -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<section class="footer-section">
+    <div class="container-fluid px-lg-5 px-4">
+        <div class="row g-5">
+
+            <!-- Vehicles -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="footer-title">VEHICLES</h6>
+                <ul class="footer-links">
+                    <li><a href="#">RANGE ROVER</a></li>
+                    <li><a href="#">DISCOVERY</a></li>
+                    <li><a href="#">DEFENDER</a></li>
+                    <li><a href="#">SV</a></li>
+                    <li><a href="#">FLEET & BUSINESS</a></li>
+                    <li><a href="#">DIPLOMATIC SALES</a></li>
+                    <li><a href="#">FIND ME A SUV</a></li>
+                    <li><a href="#">BOOK A TEST DRIVE</a></li>
+                    <li><a href="#">KEEP ME INFORMED</a></li>
+                    <li><a href="#">BUILD YOUR OWN</a></li>
+                </ul>
+            </div>
+
+            <!-- Ownership -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="footer-title">OWNERSHIP</h6>
+                <ul class="footer-links">
+                    <li><a href="#">OWNERSHIP SERVICES</a></li>
+                    <li><a href="#">INCONTROL</a></li>
+                    <li><a href="#">SOFTWARE UPDATES</a></li>
+                    <li><a href="#">LOCATE RETAILER</a></li>
+                    <li><a href="#">ONLINE SERVICE BOOKING</a></li>
+                </ul>
+
+                <h6 class="footer-title mt-4">ACCESSORIES</h6>
+                <ul class="footer-links">
+                    <li><a href="#">RANGE ROVER ACCESSORIES</a></li>
+                    <li><a href="#">DEFENDER ACCESSORIES</a></li>
+                    <li><a href="#">DISCOVERY ACCESSORIES</a></li>
+                </ul>
+            </div>
+
+            <!-- Experience -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="footer-title">EXPERIENCE</h6>
+                <ul class="footer-links">
+                    <li><a href="#">DRIVING EXPERIENCES</a></li>
+                    <li><a href="#">TRAVEL</a></li>
+                </ul>
+
+                <h6 class="footer-title mt-4">ABOUT US</h6>
+                <ul class="footer-links">
+                    <li><a href="#">JLR</a></li>
+                    <li><a href="#">SUSTAINABILITY</a></li>
+                    <li><a href="#">CSR PROJECTS</a></li>
+                    <li><a href="#">VEHICLE RECALL SEARCH</a></li>
+                    <li><a href="#">CODE OF CONDUCT</a></li>
+                </ul>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="footer-title">JOIN THE CONVERSATION</h6>
+
+                <div class="social-item">
+                    <div class="social-icon">📷</div>
+                    <span>INSTAGRAM</span>
+                </div>
+
+                <div class="social-item">
+                    <div class="social-icon">▶</div>
+                    <span>YOUTUBE</span>
+                </div>
+
+                <div class="social-item">
+                    <div class="social-icon">f</div>
+                    <span>FACEBOOK</span>
+                </div>
+
+                <div class="social-item">
+                    <div class="social-icon">𝕏</div>
+                    <span>X</span>
+                </div>
+
+                <div class="social-item">
+                    <div class="social-icon">in</div>
+                    <span>LINKEDIN</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="footer-bottom">
+
+    <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="SEARCH OUR SITE">
+    </div>
+
+    <div class="footer-menu">
+        <a href="#">CHANGE MARKET</a>
+        <a href="#">TERMS & CONDITIONS</a>
+        <a href="#">CONTACT US</a>
+        <a href="#">COOKIES & PRIVACY</a>
+        <a href="#">ACCESSIBILITY STATEMENT</a>
+    </div>
+
+    <div class="footer-logo">
+        <img src="defender image/landrover.jpg" alt="Land Rover">
+    </div>
+
+    <div class="footer-text">
+        <p>© JAGUAR LAND ROVER LIMITED 2026</p>
+
+        <p>
+            Jaguar Land Rover Limited: Registered office: Abbey Road,
+            Whitley, Coventry CV3 4LF. Registered in England No: 1672070
+        </p>
+
+        <p>
+            Weights stated reflect vehicle standard specification. Accessories and other items fitted after 
+            the point of manufacture will affect payload. Ensure Gross Vehicle Weight and Maximum 
+            Axle Loads are not exceeded when loading the vehicle with accessories, occupants, 
+            fluids and fuels, and payload.
+ .
+        </p>
+
+        <p>
+            Smart Settings is intended to be released as part of a future wireless software update. Software development and releases 
+            are subject to movements in planning and programming, and dates may be subject to change.
+        </p>
+
+        <p>There is currently a global shortage of semi-conductor components. Jaguar Land Rover India Limited 
+            (JLRIL) is affected by this shortage and as a result, certain Jaguar and Land Rover products may
+             not be available and delivery timelines for some products may be extended by authorised Jaguar Land Rover
+              Retailers. Please contact your authorised Jaguar Land Rover Retailer for further updates.
+ 
+        </p>
+
+        <p>Accessories/features shown may not be part of standard equipment. iPod is a registered trademark of Apple Inc., 
+            registered in the US and other countries. Meridian is a registered trademark of Meridian Audio Ltd. Please note not
+             all features set out above are available as standard for all Land Rover models. Some features are available as a 
+             [cost option] only. Please refer to the Owners Handbook for Navigation Terms and Conditions. The Information and 
+             specification shown are not binding and are subject to change without prior notice. These are indicative specifications 
+             for reference only.
+        </p>     
+        <p>The figures provided are as a result of official manufacturer's tests in accordance with EU legislation. A vehicle's actual 
+            fuel consumption may differ from that achieved in such tests and these figures are for comparative purposes only.
+            From 30 September 2019 Spotify will no longer be supporting the InControl Apps access. As the dominant preferred 
+            access by customers it will be available to customers via Smartphone Pack where installed.
+         </p>  
+         
+         <p><strong> note on imagery & specification. </strong>The global shortage of semiconductors is currently affecting vehicle build specifications,
+             option availability, and build timings. This is a very dynamic situation, and as a result imagery used within the website at present may not fully
+              reflect current specifications for features, options, trim and colour schemes. Please consult your authorised Retailer who will be able to confirm any 
+              current restrictions with you in order to allow an informed choice.
+        </p>
+        <p>
+            Jaguar Land Rover Limited is constantly seeking ways to improve the specification, design and production of its vehicles, parts and accessories and alterations
+             take place continually, and we reserve the right to change without notice. Some features may vary between optional and standard for different model years. The information,
+              specification, engines and colours on this website are based on European specification and may vary from market to market and are subject to change without notice. Some vehicles 
+              are shown with optional equipment and retailer-fit accessories that may not be available in all markets. Please contact your local retailer for local availability and prices.
+        </p>
+ 
+    </div>
+
+</section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        const video = document.getElementById("myVideo");
+const btn = document.getElementById("playPauseBtn");
+const icon = btn.querySelector("i");
+
+btn.addEventListener("click", function () {
+
+    if (video.paused) {
+        video.play();
+        icon.className = "bi bi-pause-fill";
+    } else {
+        video.pause();
+        icon.className = "bi bi-play-fill";
+    }
+
+});
+</script>
+
+
+<!-- caruosel -->
+    <script>
+const swiper = new Swiper(".mySwiper", {
+  loop: true,
+  centeredSlides: false,
+  grabCursor: true,
+
+  slidesPerView: 1,
+  spaceBetween: 0,
+
+   breakpoints: {
+    768: {
+      slidesPerView: 1.5,
+      spaceBetween: 30,
+    },
+1024: {
+      slidesPerView: 1.5,
+      spaceBetween: 20,
+      }
+ 
+    },
+    navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+  },
+
+  pagination: {
+    el: ".swiper-pagination",
+    type: "fraction",
+  }    
+  
+});
+
+</script>
+  </body>
+</html>
+
+
